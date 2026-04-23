@@ -1,0 +1,46 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  @apply m-0 p-0 box-border;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-black text-corp-white font-sans;
+  background: linear-gradient(135deg, #000000 0%, #0F0F0F 100%);
+  color: #F5F5F5;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-corp-darkgray;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-corp-medgray rounded-full hover:bg-corp-lightgray;
+}
+
+/* Accent glow effects - used sparingly */
+.accent-glow {
+  text-shadow: 0 0 8px #00FF41;
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.2);
+}
+
+.accent-border {
+  border-color: #00FF41;
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.15);
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-all duration-300;
+}
